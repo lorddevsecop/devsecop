@@ -3,7 +3,7 @@
   "name": "devsecop",
   "compatibility_date": "2026-12-04",
   "assets": {
-    "directory": "./
+    "directory": "./"
     "not_found_handling": "404-page"
   }
 }
