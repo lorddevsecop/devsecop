@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>devsecop.com.ar</title>
+<meta name="description" content="">
+<meta property="og:site_name" content="devsecop.com.ar">
+<meta property="og:title" content="devsecop.com.ar">
+<link rel="canonical" href="https://devsecop.com.ar">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#190d2e;--s1:#24113f;--s2:#2e1a52;--ln:#43296b;--tx:#ede5ff;--mu:#b9a9dc;--g:#a78bfa;--ti:#c4b5fd;--am:#f2b266;--rd:#ff7a7a;--v:#8b5cf6;--vl:#a78bfa;--vs:#c4b5fd;--vd:#5426a8;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:70px;height:auto}*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 'Instrument Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Schibsted Grotesk',system-ui,sans-serif;margin:0;line-height:1.1}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}a{color:inherit}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}section{padding:76px 0;border-top:1px solid var(--ln)}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.02em;margin-bottom:10px;background:linear-gradient(90deg,var(--tx) 40%,var(--vs));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--tx)}.lead{color:var(--mu);max-width:64ch;margin:0 0 26px}
+nav{position:sticky;top:0;z-index:30;background:rgba(25,13,46,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+nav .w{display:flex;align-items:center;gap:18px;height:60px}.brand{font:800 1.05rem 'Schibsted Grotesk';text-decoration:none;margin-right:auto}.brand b{color:var(--g)}
+.nl{display:flex;gap:18px}.nl a{color:var(--mu);text-decoration:none;font-size:.92rem}.nl a:hover{color:var(--tx)}
+.lg{display:flex;border:1px solid var(--ln);border-radius:8px;overflow:hidden}.lg button{background:none;border:0;color:var(--mu);padding:8px 12px;min-height:40px;font:600 .85rem inherit;cursor:pointer}.lg button[aria-pressed=true]{background:#6b3fd1;color:#fff}
+.bg{display:none;background:none;border:1px solid var(--ln);color:var(--tx);border-radius:8px;min-width:44px;min-height:44px}
+@media(max-width:1100px){.bg{display:block}.nl{display:none;position:absolute;top:60px;left:0;right:0;background:var(--s1);flex-direction:column;padding:10px 20px 16px;gap:4px;border-bottom:1px solid var(--ln)}.nl.o{display:flex}.nl a{padding:10px 0}}
+.btn{display:inline-flex;align-items:center;padding:12px 20px;border-radius:8px;font:600 1rem 'Instrument Sans';text-decoration:none;border:1px solid var(--ln);background:none;color:var(--tx);cursor:pointer;min-height:44px}.btn.p{background:#6b3fd1;color:#fff;border-color:var(--v)}.btn:hover{border-color:var(--g)}
+#hero{border:0;padding:90px 0 70px;position:relative;overflow:hidden}
+#hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 79px,rgba(167,139,250,.1) 79px 80px),repeating-linear-gradient(0deg,transparent 0 79px,rgba(167,139,250,.1) 79px 80px)}
+#hero::after{content:"";position:absolute;left:0;right:0;height:140px;top:-140px;background:linear-gradient(transparent,rgba(139,92,246,.16),rgba(61,220,151,.1),transparent);animation:scan 7s linear infinite}
+@keyframes scan{to{transform:translateY(720px)}}
+#hero .w{position:relative;z-index:1}h1{font-size:clamp(2.3rem,7vw,4.6rem);letter-spacing:-.035em;max-width:15ch}
+.hs{color:var(--mu);font-size:1.12rem;max-width:56ch;margin:22px 0 28px}.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.chip{background:var(--s1);border:1px solid var(--ln);color:var(--mu);border-radius:99px;padding:7px 14px;cursor:pointer;font:500 .88rem 'Instrument Sans';min-height:40px}.chip[aria-pressed=true]{border-color:var(--g);color:var(--tx)}.chip[disabled]{opacity:.45;cursor:not-allowed}
+.lab{background:var(--s1);border:1px solid var(--ln);border-radius:14px;padding:14px}.tb{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+.sv{overflow-x:auto;background:var(--bg);border-radius:10px;border:1px solid var(--ln)}svg{display:block;min-width:760px;width:100%;height:auto;cursor:grab}svg.z{touch-action:none}
+.acc{fill:rgba(27,31,38,.55);stroke:var(--ln);stroke-dasharray:4 5}.al{fill:var(--ti);font:700 13px 'Schibsted Grotesk',sans-serif}
+.nd rect{fill:var(--s2);stroke:#6b4aa6;transition:.2s}.nd:hover rect,.nd.sel rect{stroke:var(--g)}.nd{cursor:pointer}.nd text{fill:var(--tx);font:600 11.5px 'Instrument Sans',sans-serif;text-anchor:middle;pointer-events:none}
+.e{fill:none;stroke-width:1.8;stroke-dasharray:6 8;animation:fl 1.1s linear infinite}.e.traffic{stroke:var(--g)}.e.identity{stroke:#7cc4ff}.e.logging{stroke:var(--am)}.e.cicd{stroke:#c9a0ff}.e.guard{stroke:#e879f9}.e.off{display:none}
+@keyframes fl{to{stroke-dashoffset:-14}}
+.info{margin-top:12px;padding:16px;border:1px solid var(--ln);border-radius:10px;background:#140a26}.info h3{font-size:1.1rem;margin-bottom:8px}.info dl{margin:0;display:grid;gap:8px}.info dt{color:var(--g);font-weight:600;font-size:.85rem}.info dd{margin:0;color:var(--mu)}
+.card{background:var(--s1);border:1px solid var(--ln);border-radius:12px;padding:18px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}.card h3{font-size:1.05rem;margin-bottom:6px}.m{color:var(--mu);font-size:.9rem}
+.tag{display:inline-block;font-size:.76rem;padding:2px 8px;border-radius:6px;background:var(--s2);color:var(--ti);margin:8px 6px 0 0}.smp{border:1px solid var(--am);color:var(--am);font-size:.72rem;padding:1px 8px;border-radius:99px;margin-left:6px;white-space:nowrap}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:620px}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--ln);font-size:.92rem}th{color:var(--g);font-weight:600}
+.note{border-left:3px solid var(--am);background:var(--s1);padding:12px 16px;border-radius:0 8px 8px 0;color:var(--ti);margin:0 0 20px}
+.fm{display:grid;gap:12px;max-width:560px}label{font-size:.88rem;color:var(--mu);display:grid;gap:4px}input,select,textarea{background:var(--s1);border:1px solid var(--ln);color:var(--tx);border-radius:8px;padding:11px;font:inherit;min-height:44px;width:100%}
+.er{color:var(--rd);font-size:.85rem}.ok{color:var(--g)}.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:860px){.two{grid-template-columns:1fr}}
+.es{border:1px dashed var(--ln);border-radius:12px;padding:22px;color:var(--mu)}
+.chip:hover{border-color:var(--vl)}#hero{background:radial-gradient(60% 80% at 75% 0%,rgba(139,92,246,.38),transparent),radial-gradient(45% 60% at 5% 100%,rgba(84,38,168,.45),transparent)}.card{background:linear-gradient(160deg,rgba(46,26,82,.7),var(--s1))}.bars{display:grid;gap:10px;margin:14px 0}.br{display:grid;grid-template-columns:110px 1fr 110px;gap:10px;align-items:center;font-size:.88rem}.br i{display:block;height:16px;border-radius:6px;background:linear-gradient(90deg,var(--vd),var(--v));width:0;transition:width .8s}.br i.b{background:var(--s2);border:1px solid var(--vl)}.e2{fill:none;stroke:#5b3f8f;stroke-width:1.4;opacity:.45}.e2.on{stroke:var(--v);stroke-width:2.4;opacity:1;stroke-dasharray:6 8;animation:fl 1.1s linear infinite;animation-duration:calc(1.1s / var(--sp,1))}.nd.on rect{stroke:var(--vl);fill:#3a2266;filter:drop-shadow(0 0 6px rgba(139,92,246,.8));animation:pl 3.5s ease-in-out infinite}@keyframes pl{50%{stroke-opacity:.55}}.pz .e2.on,.pz .nd.on rect{animation-play-state:paused}.gh{fill:var(--vs);font:700 12px 'Schibsted Grotesk',sans-serif}.ret{color:var(--am)}@media(prefers-reduced-motion:reduce){.e2.on,.nd.on rect{animation:none}}.pt{border:1px solid var(--v);background:linear-gradient(135deg,rgba(84,38,168,.3),var(--s1));border-radius:12px;padding:18px;margin-top:26px}.pt h3{color:var(--vs);margin-bottom:6px}
+.ld{border-color:var(--v);background:linear-gradient(160deg,rgba(84,38,168,.28),var(--s1))}.av{width:76px;height:76px;border-radius:50%;background:linear-gradient(135deg,var(--vd),var(--v));display:grid;place-items:center;font:800 1.4rem 'Schibsted Grotesk';margin-bottom:12px}
+.pth{display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--vs)}.pth .s{padding:8px 14px;border:1px solid var(--v);border-radius:8px}dl.f{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:12px 0 0;font-size:.9rem}dl.f dt{color:var(--vs)}dl.f dd{margin:0;color:var(--mu)}
+footer{border-top:1px solid var(--ln);padding:34px 0;color:var(--mu);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){#hero::after{display:none}.e{animation:none}html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="brand" href="#top">devsecop<b>.com.ar</b></a>
+<div class="nl" id="nl"><a href="#opp" data-i="n_opp"></a><a href="#sal" data-i="n_sal"></a><a href="#lab" data-i="n_lab"></a><a href="#comp" data-i="n_comp"></a><a href="#certs" data-i="n_certs"></a><a href="#tools" data-i="n_tools"></a><a href="#mkt" data-i="n_mkt"></a><a href="#lead" data-i="n_lead"></a><a href="#hire" data-i="n_hire"></a></div>
+<div class="lg" role="group" aria-label="Idioma / Language"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button></div>
+<button class="bg" id="bg" aria-label="Menu" aria-expanded="false">☰</button></div></nav>
+
+<header id="hero"><div class="w" id="top"><h1 data-i="h1"></h1><p class="hs" data-i="hs"></p>
+<div class="cta"><a class="btn p" href="#opp" data-i="n_opp"></a><a class="btn" href="#hire" data-i="c2"></a><a class="btn" href="#comp" data-i="c3"></a></div></div></header>
+
+<section id="lab"><div class="w"><h2 data-i="lab_t"></h2><p class="lead" data-i="lab_d"></p>
+<div class="chips" id="pat"></div>
+<div class="lab"><div class="tb"><div class="chips" id="lay" style="margin:0"></div><span style="flex:1"></span>
+<button class="chip" id="zi" aria-label="Zoom +">+</button><button class="chip" id="zo" aria-label="Zoom −">−</button><button class="chip" id="zr" data-i="reset"></button><button class="chip" id="fs" data-i="full"></button></div>
+<div class="sv" id="sv"><svg id="dia" viewBox="0 0 1000 400" role="img"></svg></div>
+<div class="info" id="info" aria-live="polite"></div></div></div></section>
+
+<section id="comp"><div class="w"><h2 data-i="cp_t"></h2><p class="lead" data-i="cp_d"></p><p class="note" data-i="cp_n"></p>
+<div class="tw"><table id="mx"></table></div><div class="pt"><h3 data-i="pt_t"></h3><p class="m" data-i="pt_d"></p></div><h3 style="margin:34px 0 14px" data-i="fw_t"></h3><div class="g" id="fw"></div></div></section>
+
+<section id="hire"><div class="w"><h2 data-i="h_t"></h2><p class="lead" data-i="h_d"></p>
+<div class="two"><div><h3 style="margin-bottom:14px" data-i="f_t"></h3>
+<form class="fm" id="fm" novalidate><label><span data-i="f_n"></span><input id="fn" autocomplete="name" required></label>
+<label><span data-i="f_c"></span><input id="fc" autocomplete="organization"></label>
+<label><span data-i="f_e"></span><input id="fe" type="email" autocomplete="email" required></label>
+<label><span data-i="f_r"></span><select id="ft"><option value="rec" data-i="o_rec"></option><option value="job" data-i="o_job"></option><option value="ctc" data-i="o_ctc"></option></select></label>
+<label><span data-i="f_m"></span><textarea id="fx" rows="4" maxlength="1000" required></textarea></label>
+<div class="er" id="fe2" role="alert"></div><div><button class="btn p" type="submit" data-i="f_s"></button></div><div class="m" id="fo" aria-live="polite"></div></form></div>
+<div><h3 style="margin-bottom:14px" data-i="cd_t"></h3><div class="tb"><select id="kc" aria-label="Cloud"></select><select id="ks" aria-label="Seniority"></select></div><div id="cd" style="display:grid;gap:12px"></div></div></div></div></section>
+
+<section id="opp"><div class="w"><h2 data-i="opp_t"></h2><p class="lead" data-i="opp_d"></p><p class="note" data-i="opp_n"></p>
+<div class="chips" id="ot"></div><div class="tb"><input id="oq" type="search" style="max-width:300px" aria-label="Search"><select id="oc" style="width:auto" aria-label="Cloud"></select><select id="os" style="width:auto" aria-label="Seniority"></select><select id="oe" style="width:auto" aria-label="Employment"></select></div>
+<div class="es" id="ol" aria-live="polite"></div><h3 style="margin:30px 0 12px" data-i="cn_t"></h3><div class="tw"><table id="cx"></table></div>
+<h3 style="margin:30px 0 8px" data-i="sal_t"></h3><p class="m" data-i="sal_d"></p></div></section>
+<section id="sal"><div class="w"><h2 data-i="sl_t"></h2><p class="lead" data-i="sl_d"></p><p class="note" data-i="sl_n"></p>
+<div class="tb"><select id="sl_c" style="width:auto" aria-label="Certification"></select><select id="sl_r" style="width:auto" aria-label="Role"></select><select id="sl_s" style="width:auto" aria-label="Seniority"></select><select id="sl_k" style="width:auto" aria-label="Country"></select><select id="sl_u" style="width:auto" aria-label="Currency"></select><input id="sl_v" type="number" min="0" step="any" style="max-width:200px"></div>
+<div class="lab" id="sres" aria-live="polite"></div></div></section>
+<section id="certs"><div class="w"><h2 data-i="ce_t"></h2><p class="lead" data-i="ce_d"></p><p class="note" data-i="ce_n"></p>
+<div class="tb"><input id="cq" type="search" style="max-width:320px" aria-label="Search"></div><div class="chips" id="cf"></div><div class="g" id="cg"></div>
+<h3 style="margin:34px 0 12px" data-i="pa_t"></h3><div class="pth" id="pth"></div><p class="m" data-i="pa_n"></p></div></section>
+<section id="awslab"><div class="w"><h2 data-i="aw_t"></h2><p class="lead" data-i="aw_d"></p><p class="note" data-i="aw_n"></p>
+<div class="chips" id="awp"></div><div class="lab"><div class="tb"><button class="chip" id="awpz"></button><label class="m"><span data-i="aw_sp"></span> <select id="awsp" style="width:auto"><option value="0.5">0.5x</option><option value="1" selected>1x</option><option value="2">2x</option></select></label></div>
+<div class="sv"><svg id="awg" viewBox="0 0 900 440" role="img" aria-label="AWS certification paths"></svg></div><div class="info" id="awi" aria-live="polite"></div></div></div></section>
+<section id="tools"><div class="w"><h2 data-i="t_t"></h2><p class="lead" data-i="t_d"></p><div class="chips" id="tc"></div><div class="g" id="tg"></div></div></section>
+
+<section id="lead"><div class="w"><h2 data-i="ld_t"></h2><p class="lead" data-i="ld_d"></p>
+<h3 style="margin:0 0 14px" data-i="fx_t"></h3><article class="card ld" id="fnd"></article>
+<h3 style="margin:34px 0 14px" data-i="cr_t"></h3><div class="g" id="crew"></div></div></section>
+<section id="mkt"><div class="w"><h2 data-i="m_t"></h2><p class="lead" data-i="m_d"></p><div class="g">
+<div class="es"><h3 data-i="s_t"></h3><p data-i="s_d"></p></div><div class="es"><h3 data-i="r_t"></h3><p data-i="r_d"></p></div><div class="es"><h3 data-i="j_t"></h3><p data-i="j_d"></p></div></div></div></section>
+
+<footer><div class="w"><span data-i="ft_t"></span> · <a href="https://devsecop.com.ar">devsecop.com.ar</a></div></footer>
+
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let lang='es';try{lang=localStorage.getItem('lang')||'es'}catch(e){}
+const T={es:{n_lab:'Laboratorio cloud',n_comp:'Cumplimiento',n_hire:'Contratar talento',n_tools:'Toolkit open source',n_mkt:'Investigación',
+title:'devsecop.com.ar | Talento DevSecOps y arquitectura cloud',desc:'Plataforma argentina de talento DevSecOps, arquitecturas AWS y Azure, cumplimiento y herramientas open source.',
+h1:'Seguridad cloud con alcance global, desde Argentina.',hs:'Explorá arquitecturas empresariales de AWS, mapeá controles de seguridad a marcos de cumplimiento y conectá con talento DevSecOps de Argentina, Latinoamérica y el mundo.',c1:'Explorar arquitecturas',c2:'Contratar talento DevSecOps',c3:'Cumplimiento y gobierno',
+lab_t:'Laboratorio de arquitectura cloud',lab_d:'Elegí un patrón, filtrá por capa y hacé clic en un componente para ver su rol, controles y errores comunes. Arrastrá para mover el diagrama cuando esté ampliado.',reset:'Restablecer',full:'Pantalla completa',
+l_traffic:'Tráfico',l_identity:'Identidad',l_logging:'Logs',l_cicd:'CI/CD',l_guard:'Guardarraíles',d_p:'Propósito',d_s:'Controles de seguridad',d_m:'Error común',soon:'Próximamente',aws:'AWS',az:'Azure',
+cp_t:'Cumplimiento y gobierno de seguridad',cp_d:'Cómo se relacionan dominios de seguridad con servicios de AWS, Azure y marcos de referencia.',cp_n:'Estos mapeos son ilustrativos. Usar un servicio cloud no hace que una organización cumpla ISO 27001, SOC 2, PCI DSS o GDPR: la certificación y el cumplimiento dependen de procesos, evidencia y auditoría.',
+dom:'Dominio',fw:'Marcos',fw_t:'Marcos de referencia',doc:'Documentación oficial',
+h_t:'Contratar talento DevSecOps',h_d:'Para recruiters, headhunters y equipos de ingeniería que buscan ingenieros cloud y de seguridad en Argentina, Latinoamérica y remoto global.',f_t:'Consulta para empresas',f_n:'Nombre',f_c:'Empresa',f_e:'Email',f_r:'Tipo de consulta',o_rec:'Búsqueda de talento',o_job:'Publicar una búsqueda',o_ctc:'Contactar a la plataforma',f_m:'Mensaje',f_s:'Enviar consulta',
+e_req:'Completá nombre, email y mensaje.',e_mail:'Ingresá un email válido.',f_ok:'Datos validados. El envío todavía no está conectado: no se guardó ni envió nada. Requiere un backend (Worker + D1 + Turnstile).',
+cd_t:'Candidatos (perfiles de muestra)',any:'Cualquiera',all:'Todos',sen:'Seniority',sample:'Muestra',intro:'Solicitar presentación',none:'Ningún perfil coincide con los filtros.',cn:'Sin datos de contacto: se publican solo con consentimiento.',
+t_t:'Toolkit open source DevSecOps',t_d:'Repositorios de referencia por categoría. Estrellas, licencia y actividad se mostrarán con datos en vivo de la API de GitHub cuando esté conectada; no se muestran cifras sin verificar.',
+pend:'Estrellas, licencia y última actividad: pendiente de actualización en vivo.',repo:'Repositorio',
+m_t:'Inteligencia de mercado',m_d:'Estas secciones requieren datos verificados y todavía no están cargadas.',s_t:'Salarios',s_d:'Sin datos de salarios verificados. Se mostrarán con fuente, fecha, moneda y período (mensual o anual, bruto o neto).',r_t:'Investigación',r_d:'Biblioteca de papers y publicaciones técnicas pendiente de curaduría con fuentes primarias.',j_t:'Ofertas y tendencias',j_d:'Sin conectores de ofertas configurados. La versión anterior incluye ofertas de muestra.',ft_t:'Plataforma argentina de talento DevSecOps'},
+en:{n_lab:'Cloud lab',n_comp:'Compliance',n_hire:'Hire talent',n_tools:'Open source toolkit',n_mkt:'Research',
+title:'devsecop.com.ar | DevSecOps talent and cloud architecture',desc:'Argentine DevSecOps talent platform with AWS and Azure architectures, compliance guidance and an open source toolkit.',
+h1:'Cloud security with global reach, from Argentina.',hs:'Explore enterprise AWS architectures, map security controls to compliance frameworks and connect with DevSecOps talent across Argentina, Latin America and worldwide remote.',c1:'Explore architectures',c2:'Hire DevSecOps talent',c3:'Compliance and governance',
+lab_t:'Cloud architecture lab',lab_d:'Pick a pattern, filter by layer and click a component to see its role, controls and common mistakes. Drag to pan the diagram when zoomed in.',reset:'Reset',full:'Full screen',
+l_traffic:'Traffic',l_identity:'Identity',l_logging:'Logging',l_cicd:'CI/CD',l_guard:'Guardrails',d_p:'Purpose',d_s:'Security controls',d_m:'Common misconfiguration',soon:'Coming soon',aws:'AWS',az:'Azure',
+cp_t:'Compliance and security governance',cp_d:'How security domains relate to AWS services, Azure services and reference frameworks.',cp_n:'These mappings are illustrative. Using a cloud service does not make an organization compliant with ISO 27001, SOC 2, PCI DSS or GDPR: certification and compliance depend on processes, evidence and audit.',
+dom:'Domain',fw:'Frameworks',fw_t:'Reference frameworks',doc:'Official documentation',
+h_t:'Hire DevSecOps talent',h_d:'For recruiters, headhunters and engineering teams looking for cloud and security engineers in Argentina, Latin America and global remote.',f_t:'Company inquiry',f_n:'Name',f_c:'Company',f_e:'Email',f_r:'Inquiry type',o_rec:'Talent search',o_job:'Submit a job opening',o_ctc:'Contact the platform',f_m:'Message',f_s:'Send inquiry',
+e_req:'Fill in name, email and message.',e_mail:'Enter a valid email.',f_ok:'Input validated. Submission is not connected yet: nothing was saved or sent. It needs a backend (Worker + D1 + Turnstile).',
+cd_t:'Candidates (sample profiles)',any:'Any',all:'All',sen:'Seniority',sample:'Sample',intro:'Request introduction',none:'No profile matches the filters.',cn:'No contact details: published only with consent.',
+t_t:'DevSecOps open source toolkit',t_d:'Reference repositories by category. Stars, license and activity will come from live GitHub API data once connected; no unverified figures are shown.',
+pend:'Stars, license and last activity: pending live refresh.',repo:'Repository',
+m_t:'Market intelligence',m_d:'These sections need verified data and are not loaded yet.',s_t:'Salaries',s_d:'No verified salary data. It will be shown with source, date, currency and period (monthly or annual, gross or net).',r_t:'Research',r_d:'Library of papers and technical publications pending curation from primary sources.',j_t:'Jobs and trends',j_d:'No job connectors configured. The earlier version includes sample listings.',ft_t:'Argentine DevSecOps talent platform'}};
+Object.assign(T.es,{n_opp:'Oportunidades',n_certs:'Certificaciones',n_lead:'Liderazgo',pt_t:'Purple Team',pt_d:'Purple Team es la colaboración entre equipos ofensivos (red) y defensivos (blue): se simulan técnicas de atacantes, por ejemplo con MITRE ATT&CK, para validar y mejorar la detección y la respuesta.',
+opp_t:'Oportunidades',opp_d:'Hub de descubrimiento: Argentina, remoto global, liderazgo y consultoría.',opp_n:'Todavía no hay ofertas publicadas. La ingesta automática existe como borrador de Worker (Remotive, Arbeitnow, Greenhouse, Lever, Ashby) que no se desplegó ni se verificó. No se muestran ofertas ni estadísticas hasta que haya registros reales en la base de datos.',
+t_ar:'Argentina',t_rm:'Remoto global',t_la:'Latinoamérica',t_ex:'Ejecutivo y liderazgo',t_ct:'Contratos y consultoría',oq:'Buscar puesto o tecnología',emp:'Tipo de empleo',emp_ft:'Tiempo completo',emp_ct:'Contrato',o_empty:'Sin ofertas verificadas en esta categoría. Cuando la base tenga registros, los filtros se aplicarán acá.',
+cn_t:'Conectores de ofertas',cn_s:'Fuente',cn_st:'Estado',cn_db:'Ofertas en la base',cn_d:'Borrador en Worker; no desplegado ni verificado',cn_p:'Pendiente: requiere lista de empresas',sal_t:'Inteligencia salarial',sal_d:'Cada dato se clasificará como verificado (publicado en la oferta), estimado o no informado, con moneda y período originales. Hoy no hay datos cargados.',
+ce_t:'Certificaciones y credenciales profesionales',ce_d:'Directorio por emisor con dificultad, habilidades y puestos relacionados.',ce_n:'El estado vigente de cada certificación no se verificó en esta sesión: confirmalo siempre en la página oficial. Ninguna credencial implica que miembros de la plataforma la posean.',cq:'Buscar certificación',ce_st:'Verificar estado en el sitio oficial',exp:'Experiencia sugerida (orientativa)',roles:'Puestos',diff:'Dificultad',d0:'Varía',d1:'Fundamental',d2:'Intermedia',d3:'Avanzada',x0:'Según el examen',x1:'Poca experiencia previa',x2:'1–2 años de práctica',x3:'3+ años de práctica',ce_off:'Página oficial',
+pa_t:'Ruta profesional (ilustrativa)',pa_n:'Orientativa: no es un camino oficial de ningún emisor. Las comparaciones y los puestos relacionados requieren la base de ofertas.',
+ld_t:'Fundadores y liderazgo',ld_d:'Perfiles editables. Se completarán con información y fotos autorizadas; no se inventan experiencias, títulos ni vínculos de propiedad.',fx_t:'Fundador y liderazgo ejecutivo',cr_t:'Equipo central y liderazgo técnico',fd_t:'Fundador y Director Técnico de Operaciones',fd_b:'Biografía ejecutiva pendiente. Describirá visión de plataforma, dirección técnica y liderazgo operativo, con las organizaciones y los roles exactos de cada emprendimiento.',cm_t:'Profesional técnico',cm_b:'Biografía pendiente.',ns:'No configurado',k_ph:'Foto',k_web:'Sitio web',k_ce:'Certificaciones',k_or:'Organizaciones y roles',k_sp:'Especialización',smpl:'Marcador de posición'});
+Object.assign(T.en,{n_opp:'Opportunities',n_certs:'Certifications',n_lead:'Leadership',pt_t:'Purple Team',pt_d:'Purple Team is collaboration between offensive (red) and defensive (blue) teams: attacker techniques, for example from MITRE ATT&CK, are emulated to validate and improve detection and response.',
+opp_t:'Opportunities',opp_d:'Discovery hub: Argentina, global remote, leadership and consulting.',opp_n:'No listings are published yet. Automated ingestion exists as a Worker draft (Remotive, Arbeitnow, Greenhouse, Lever, Ashby) that has not been deployed or verified. No listings or statistics are shown until real database records exist.',
+t_ar:'Argentina',t_rm:'Global remote',t_la:'Latin America',t_ex:'Executive & leadership',t_ct:'Contracting & consulting',oq:'Search title or technology',emp:'Employment type',emp_ft:'Full-time',emp_ct:'Contract',o_empty:'No verified listings in this category. Once the database has records, filters will apply here.',
+cn_t:'Job connectors',cn_s:'Source',cn_st:'Status',cn_db:'Jobs in database',cn_d:'Worker draft; not deployed or verified',cn_p:'Pending: needs a list of companies',sal_t:'Salary intelligence',sal_d:'Each figure will be labeled verified (published in the listing), estimated or not disclosed, with original currency and period. No data is loaded today.',
+ce_t:'Certifications and professional credentials',ce_d:'Directory by issuer with difficulty, skills and related roles.',ce_n:'The current status of each certification was not verified in this session: always confirm on the official page. No credential implies that platform members hold it.',cq:'Search certifications',ce_st:'Verify status on the official site',exp:'Suggested experience (indicative)',roles:'Roles',diff:'Difficulty',d0:'Varies',d1:'Foundational',d2:'Intermediate',d3:'Advanced',x0:'Depends on the exam',x1:'Little prior experience',x2:'1–2 years hands-on',x3:'3+ years hands-on',ce_off:'Official page',
+pa_t:'Career pathway (illustrative)',pa_n:'Indicative only: not an official path from any issuer. Comparisons and related roles need the jobs database.',
+ld_t:'Founders and leadership',ld_d:'Editable profiles. They will be filled with authorized information and photos; no experience, titles or ownership links are invented.',fx_t:'Founder and executive leadership',cr_t:'Core team and technical leadership',fd_t:'Founder & Technical Director of Operations',fd_b:'Executive biography pending. It will describe platform vision, technical direction and operational leadership, with the exact organizations and roles for each venture.',cm_t:'Technical professional',cm_b:'Biography pending.',ns:'Not set',k_ph:'Photo',k_web:'Website',k_ce:'Certifications',k_or:'Organizations and roles',k_sp:'Specialization',smpl:'Placeholder'});
+const t=k=>T[lang][k],L=a=>a[lang==='es'?0:1];
+
+/* ---- architecture data ---- */
+const PAT=['Landing Zone multi-cuenta|Multi-account Landing Zone','Governance|Security governance','CI/CD DevSecOps','EKS','Data lake','Streaming','Zero Trust','DR multi-region','Serverless','IR / Monitoring'];
+const ACC=[[20,20,300,150,'Management'],[350,20,300,150,'Security'],[680,20,300,150,'Log Archive'],[20,200,300,150,'Network'],[350,200,300,150,'Workload Prod'],[680,200,300,150,'Infrastructure / CI']];
+const ND={
+org:{x:40,y:70,l:'Organizations + SCP',p:['Agrupa cuentas en OUs y aplica políticas de guardarraíl.','Groups accounts into OUs and applies guardrail policies.'],s:['Las SCP limitan permisos máximos; no otorgan permisos.','SCPs cap maximum permissions; they grant none.'],m:['Operar cargas en la cuenta de administración.','Running workloads in the management account.']},
+ic:{x:180,y:70,l:'IAM Identity Center',p:['SSO centralizado con permission sets por cuenta.','Central SSO with per-account permission sets.'],s:['MFA, federación con el IdP, sesiones cortas.','MFA, IdP federation, short sessions.'],m:['Usuarios IAM de larga duración en cada cuenta.','Long-lived IAM users in each account.']},
+sh:{x:370,y:70,l:'Security Hub + GuardDuty',p:['Agrega hallazgos y detecta amenazas en toda la organización.','Aggregates findings and detects threats across the organization.'],s:['Administrador delegado, estándares CIS/FSBP, alertas por EventBridge.','Delegated admin, CIS/FSBP standards, EventBridge alerting.'],m:['Habilitarlos solo en algunas regiones o cuentas.','Enabling them only in some regions or accounts.']},
+kms:{x:510,y:70,l:'KMS',p:['Claves administradas por el cliente para cifrado.','Customer-managed keys for encryption.'],s:['Políticas de clave mínimas, rotación y auditoría en CloudTrail.','Least-privilege key policies, rotation and CloudTrail auditing.'],m:['Políticas de clave con principal comodín.','Key policies with wildcard principals.']},
+logs:{x:700,y:70,l:'S3 Log Archive',p:['Almacén inmutable de CloudTrail y AWS Config.','Immutable store for CloudTrail and AWS Config.'],s:['Object Lock, versionado, solo escritura para los productores.','Object Lock, versioning, write-only for producers.'],m:['Permitir borrado desde cuentas de carga.','Allowing deletes from workload accounts.']},
+tgw:{x:40,y:250,l:'Transit Gateway',p:['Hub de enrutamiento entre VPCs y redes on-premises.','Routing hub between VPCs and on-premises networks.'],s:['Tablas de rutas segmentadas por entorno.','Environment-segmented route tables.'],m:['Una única tabla de rutas que permite todo.','A single allow-all route table.']},
+nfw:{x:180,y:250,l:'Network Firewall',p:['Inspección con reglas stateful e IDS/IPS.','Inspection with stateful rules and IDS/IPS.'],s:['Egress filtrado por dominio; logs a S3 y CloudWatch.','Domain-filtered egress; logs to S3 and CloudWatch.'],m:['Rutas que evitan el firewall (enrutamiento asimétrico).','Routes that bypass the firewall (asymmetric routing).']},
+wl:{x:370,y:250,l:'VPC + EKS',p:['Cargas en subredes privadas; salida por la red central.','Workloads in private subnets; egress via the central network.'],s:['IRSA, políticas de red, VPC endpoints, subredes privadas.','IRSA, network policies, VPC endpoints, private subnets.'],m:['Endpoint público del clúster sin restricciones.','Unrestricted public cluster endpoint.']},
+ci:{x:700,y:250,l:'Pipeline + Terraform',p:['Despliega infraestructura y aplicaciones en cada cuenta.','Deploys infrastructure and apps into each account.'],s:['Rol de despliegue por cuenta, escaneo IaC, aprobaciones.','Per-account deploy role, IaC scanning, approvals.'],m:['Un único rol administrador para todos los entornos.','One shared admin role for all environments.']}};
+const ED=[['org','ic','identity'],['ic','wl','identity'],['org','sh','guard'],['org','wl','guard'],['tgw','nfw','traffic'],['nfw','wl','traffic'],['wl','logs','logging'],['sh','logs','logging'],['nfw','logs','logging'],['ci','wl','cicd']];
+let hid=new Set(),sel='org',vb={x:0,y:0,w:1000,h:400};
+function drawPat(){$('pat').innerHTML=['AWS','Azure'].map((c,i)=>`<button class="chip" ${i?'disabled':'aria-pressed="true"'}>${c}${i?' · '+esc(t('soon')):''}</button>`).join('')+PAT.map((p,i)=>{const n=p.split('|');return `<button class="chip" ${i?'disabled':'aria-pressed="true"'}>${esc(n.length>1?L(n):n[0])}${i?' · '+esc(t('soon')):''}</button>`}).join('')}
+function drawLay(){$('lay').innerHTML=['traffic','identity','logging','cicd','guard'].map(k=>`<button class="chip" data-k="${k}" aria-pressed="${!hid.has(k)}">${esc(t('l_'+k))}</button>`).join('')}
+function drawDia(){let s=ACC.map(a=>`<rect class="acc" x="${a[0]}" y="${a[1]}" width="${a[2]}" height="${a[3]}" rx="10"/><text class="al" x="${a[0]+12}" y="${a[1]+22}">${a[4]}</text>`).join('');
+ s+=ED.map(([a,b,k])=>{const p=ND[a],q=ND[b],x1=p.x+60,y1=p.y+22,x2=q.x+60,y2=q.y+22,mx=(x1+x2)/2;return `<path class="e ${k}${hid.has(k)?' off':''}" d="M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}"/>`}).join('');
+ s+=Object.entries(ND).map(([id,n])=>`<g class="nd${id===sel?' sel':''}" tabindex="0" role="button" data-n="${id}" aria-label="${esc(n.l)}"><rect x="${n.x}" y="${n.y}" width="120" height="44" rx="8"/><text x="${n.x+60}" y="${n.y+26}">${esc(n.l)}</text></g>`).join('');
+ $('dia').innerHTML=s;setVB();}
+function setVB(){$('dia').setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);$('dia').classList.toggle('z',vb.w<1000)}
+function drawInfo(){const n=ND[sel];$('info').innerHTML=`<h3>${esc(n.l)}</h3><dl><dt>${esc(t('d_p'))}</dt><dd>${esc(L(n.p))}</dd><dt>${esc(t('d_s'))}</dt><dd>${esc(L(n.s))}</dd><dt>${esc(t('d_m'))}</dt><dd>${esc(L(n.m))}</dd></dl>`}
+$('lay').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;hid.has(b.dataset.k)?hid.delete(b.dataset.k):hid.add(b.dataset.k);drawLay();drawDia()};
+const pick=e=>{const g=e.target.closest('.nd');if(g){sel=g.dataset.n;drawDia();drawInfo()}};
+$('dia').addEventListener('click',pick);$('dia').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(e)}});
+const zoom=f=>{const cx=vb.x+vb.w/2,cy=vb.y+vb.h/2;vb.w=Math.min(1000,Math.max(250,vb.w*f));vb.h=vb.w*.4;vb.x=Math.min(1000-vb.w,Math.max(0,cx-vb.w/2));vb.y=Math.min(400-vb.h,Math.max(0,cy-vb.h/2));setVB()};
+$('zi').onclick=()=>zoom(.7);$('zo').onclick=()=>zoom(1/.7);$('zr').onclick=()=>{vb={x:0,y:0,w:1000,h:400};setVB()};
+$('fs').onclick=()=>{const e=$('sv');document.fullscreenElement?document.exitFullscreen():e.requestFullscreen&&e.requestFullscreen()};
+let dr=null;$('dia').addEventListener('pointerdown',e=>{if(vb.w<1000)dr={x:e.clientX,y:e.clientY,vx:vb.x,vy:vb.y}});
+addEventListener('pointermove',e=>{if(!dr)return;const k=vb.w/$('dia').clientWidth;vb.x=Math.min(1000-vb.w,Math.max(0,dr.vx-(e.clientX-dr.x)*k));vb.y=Math.min(400-vb.h,Math.max(0,dr.vy-(e.clientY-dr.y)*k));setVB()});
+addEventListener('pointerup',()=>dr=null);
+
+/* ---- compliance ---- */
+const MX=[[['Identidad','Identity'],'IAM / Identity Center','Entra ID','ISO 27001, NIST CSF'],[['Registros','Logging'],'CloudTrail','Azure Monitor','SOC 2'],[['Gestión de vulnerabilidades','Vulnerability management'],'Inspector','Defender for Cloud','CIS Controls'],[['Protección de datos','Data protection'],'KMS','Key Vault','ISO 27001'],[['Seguridad de red','Network security'],'Network Firewall','Azure Firewall','NIST CSF'],[['Seguridad de contenedores','Container security'],'EKS / ECR','AKS / ACR','CIS, NIST']];
+const FW=[['NIST CSF 2.0','https://www.nist.gov/cyberframework',['Marco para gestionar riesgo de ciberseguridad por funciones.','Framework to manage cybersecurity risk by function.']],
+['NIST SSDF (SP 800-218)','https://csrc.nist.gov/projects/ssdf',['Prácticas de desarrollo seguro de software.','Secure software development practices.']],
+['ISO/IEC 27001','https://www.iso.org/standard/27001',['Estándar certificable de sistema de gestión de seguridad de la información.','Certifiable standard for an information security management system.']],
+['SOC 2','https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2',['Informes de auditoría sobre controles de servicio (AICPA).','Audit reports on service controls (AICPA).']],
+['CIS Controls','https://www.cisecurity.org/controls',['Controles priorizados de defensa.','Prioritized defensive controls.']],
+['OWASP SAMM','https://owaspsamm.org',['Modelo de madurez de software seguro.','Software assurance maturity model.']],
+['SLSA','https://slsa.dev',['Niveles de integridad de la cadena de suministro.','Supply chain integrity levels.']],
+['MITRE ATT&CK','https://attack.mitre.org',['Base de conocimiento de tácticas y técnicas de atacantes.','Knowledge base of adversary tactics and techniques.']]];
+function drawComp(){$('mx').innerHTML=`<tr><th>${t('dom')}</th><th>AWS</th><th>Azure</th><th>${t('fw')}</th></tr>`+MX.map(r=>`<tr><td>${esc(L(r[0]))}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td></tr>`).join('');
+ $('fw').innerHTML=FW.map(f=>`<article class="card"><h3>${esc(f[0])}</h3><p class="m">${esc(L(f[2]))}</p><a href="${esc(f[1])}" target="_blank" rel="noopener noreferrer">${esc(t('doc'))}</a></article>`).join('')}
+
+/* ---- recruiter ---- */
+const CAND=[['Senior DevSecOps','Senior',['AWS','Kubernetes','Terraform'],'Buenos Aires, AR'],['Cloud Security Architect','Principal',['Azure','Sentinel','Entra ID'],'Remote LATAM'],['Platform Engineer','Mid',['AWS','Azure','ArgoCD'],'Córdoba, AR']];
+function drawCand(){const c=$('kc').value,s=$('ks').value;const a=CAND.filter(x=>(!c||x[2].includes(c))&&(!s||x[1]===s));
+ $('cd').innerHTML=a.length?a.map(x=>`<article class="card"><h3>${esc(x[0])}<span class="smp">${esc(t('sample'))}</span></h3><div class="m">${esc(x[1])} · ${esc(x[3])}</div>${x[2].map(k=>`<span class="tag">${esc(k)}</span>`).join('')}<p class="m">${esc(t('cn'))}</p><a class="btn" href="#fm" data-intro="1">${esc(t('intro'))}</a></article>`).join(''):`<div class="es">${esc(t('none'))}</div>`}
+function drawSel(){const c=$('kc').value,s=$('ks').value;$('kc').innerHTML=`<option value="">${t('any')} · Cloud</option><option>AWS</option><option>Azure</option>`;$('ks').innerHTML=`<option value="">${t('any')} · ${t('sen')}</option><option>Mid</option><option>Senior</option><option>Principal</option>`;$('kc').value=c;$('ks').value=s}
+['kc','ks'].forEach(i=>$(i).addEventListener('change',drawCand));
+$('cd').onclick=e=>{if(e.target.closest('[data-intro]'))$('ft').value='rec'};
+$('fm').onsubmit=e=>{e.preventDefault();const v=i=>$(i).value.trim();$('fo').textContent='';
+ if(!v('fn')||!v('fe')||!v('fx')){$('fe2').textContent=t('e_req');return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('fe'))){$('fe2').textContent=t('e_mail');return}
+ $('fe2').textContent='';$('fo').textContent=t('f_ok')};
+
+/* ---- toolkit ---- */
+const R=[['Semgrep','https://github.com/semgrep/semgrep','SAST',['Análisis estático por reglas.','Rule-based static analysis.']],['OWASP ZAP','https://github.com/zaproxy/zaproxy','DAST',['Escáner dinámico de aplicaciones web.','Dynamic web application scanner.']],['Nuclei','https://github.com/projectdiscovery/nuclei','DAST',['Escaneo por plantillas.','Template-based scanning.']],
+['Trivy','https://github.com/aquasecurity/trivy','SCA',['Vulnerabilidades, IaC y secretos en imágenes y repos.','Vulnerabilities, IaC and secrets in images and repos.']],['Syft','https://github.com/anchore/syft','SCA',['Generación de SBOM.','SBOM generation.']],['Grype','https://github.com/anchore/grype','SCA',['Escáner de vulnerabilidades sobre SBOM e imágenes.','Vulnerability scanner for SBOMs and images.']],
+['Falco','https://github.com/falcosecurity/falco','K8s',['Detección de amenazas en runtime.','Runtime threat detection.']],['Kyverno','https://github.com/kyverno/kyverno','K8s',['Policy as code para Kubernetes.','Policy as code for Kubernetes.']],['OPA Gatekeeper','https://github.com/open-policy-agent/gatekeeper','K8s',['Admission control con OPA.','Admission control with OPA.']],
+['Checkov','https://github.com/bridgecrewio/checkov','IaC',['Análisis de Terraform, CloudFormation y más.','Scans Terraform, CloudFormation and more.']],['tfsec','https://github.com/aquasecurity/tfsec','IaC',['Escáner de Terraform; el proyecto indica migración hacia Trivy. Verificar estado.','Terraform scanner; the project points to Trivy as its successor. Verify status.']],
+['Gitleaks','https://github.com/gitleaks/gitleaks','Secrets',['Detección de secretos en git.','Secret detection in git.']],['TruffleHog','https://github.com/trufflesecurity/trufflehog','Secrets',['Búsqueda y verificación de secretos.','Secret discovery and verification.']],
+['Sigstore Cosign','https://github.com/sigstore/cosign','CI/CD',['Firma y verificación de artefactos.','Artifact signing and verification.']],['Prowler','https://github.com/prowler-cloud/prowler','Cloud',['Auditoría de seguridad en AWS, Azure y más.','Security assessments for AWS, Azure and more.']]];
+let tc='';
+function drawTools(){const cats=['',...new Set(R.map(r=>r[2]))];$('tc').innerHTML=cats.map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===tc}">${c||t('all')}</button>`).join('');
+ $('tg').innerHTML=R.filter(r=>!tc||r[2]===tc).map(r=>`<article class="card"><h3>${esc(r[0])}</h3><span class="tag">${r[2]}</span><p class="m">${esc(L(r[3]))}</p><p class="m">${esc(t('pend'))}</p><a href="${esc(r[1])}" target="_blank" rel="noopener noreferrer">${esc(t('repo'))}</a></article>`).join('')}
+$('tc').onclick=e=>{const b=e.target.closest('[data-c]');if(b){tc=b.dataset.c;drawTools()}};
+
+/* ---- opportunities ---- */
+let ot='ar';
+const CN=[['Remotive','cn_d'],['Arbeitnow','cn_d'],['Greenhouse','cn_p'],['Lever','cn_p'],['Ashby','cn_p']];
+function drawOpp(){const v=['oc','os','oe'].map(i=>$(i).value);
+ $('ot').innerHTML=['ar','rm','la','ex','ct'].map(k=>`<button class="chip" data-o="${k}" aria-pressed="${k===ot}">${esc(t('t_'+k))}</button>`).join('');
+ $('oq').placeholder=t('oq');
+ $('oc').innerHTML=`<option value="">${t('any')} · AWS / Azure</option><option>AWS</option><option>Azure</option>`;
+ $('os').innerHTML=`<option value="">${t('any')} · ${t('sen')}</option><option>Senior</option><option>Staff</option><option>Principal</option><option>Director</option>`;
+ $('oe').innerHTML=`<option value="">${t('any')} · ${t('emp')}</option><option value="ft">${t('emp_ft')}</option><option value="ct">${t('emp_ct')}</option>`;
+ ['oc','os','oe'].forEach((i,j)=>$(i).value=v[j]);
+ $('ol').innerHTML=`<b>${esc(t('t_'+ot))}</b><br>${esc(t('o_empty'))}`;
+ $('cx').innerHTML=`<tr><th>${t('cn_s')}</th><th>${t('cn_st')}</th><th>${t('cn_db')}</th></tr>`+CN.map(c=>`<tr><td>${c[0]}</td><td>${esc(t(c[1]))}</td><td>–</td></tr>`).join('')}
+$('ot').onclick=e=>{const b=e.target.closest('[data-o]');if(b){ot=b.dataset.o;drawOpp()}};['oc','os','oe','oq'].forEach(i=>$(i).addEventListener('input',drawOpp));
+/* ---- certifications ---- */
+const AU='https://aws.amazon.com/certification/certified-',MS='https://learn.microsoft.com/en-us/credentials/certifications/',LF='https://training.linuxfoundation.org/certification/';
+const CE=[['AWS Certified Solutions Architect – Professional','AWS','aws',3,['Multi-account','Resilience','Cost'],'Cloud Architect',AU+'solutions-architect-professional/'],
+['AWS Certified Security – Specialty','AWS','aws',3,['IAM','Logging','Data protection'],'Cloud Security Engineer',AU+'security-specialty/'],
+['AWS Certified DevOps Engineer – Professional','AWS','aws',3,['CI/CD','Automation','Monitoring'],'DevSecOps, Platform Engineer',AU+'devops-engineer-professional/'],
+['AWS Certified Advanced Networking – Specialty','AWS','aws',3,['VPC','Hybrid networking','Routing'],'Cloud Network Architect',AU+'advanced-networking-specialty/'],
+['Microsoft Certified: Cybersecurity Architect Expert','Microsoft','az',3,['Zero Trust','SecOps','Identity'],'Security Architect',MS+'cybersecurity-architect-expert/'],
+['Microsoft Certified: DevOps Engineer Expert','Microsoft','az',3,['Pipelines','IaC','Compliance'],'DevSecOps, Platform Engineer',MS+'devops-engineer/'],
+['Microsoft Certified: Azure Solutions Architect Expert','Microsoft','az',3,['Identity','Networking','Governance'],'Cloud Architect',MS+'azure-solutions-architect/'],
+['Microsoft Certified: Azure Security Engineer Associate','Microsoft','az',2,['Defender for Cloud','Key Vault','Network security'],'Cloud Security Engineer',MS+'azure-security-engineer/'],
+['Certified Kubernetes Administrator (CKA)','CNCF / Linux Foundation','k8s',2,['Cluster operations','Networking','Troubleshooting'],'SRE, Kubernetes Engineer',LF+'certified-kubernetes-administrator-cka/'],
+['Certified Kubernetes Application Developer (CKAD)','CNCF / Linux Foundation','k8s',2,['Workloads','Config','Observability'],'Platform Engineer, Developer',LF+'certified-kubernetes-application-developer-ckad/'],
+['Certified Kubernetes Security Specialist (CKS)','CNCF / Linux Foundation','k8s',3,['Hardening','Supply chain','Runtime security'],'Kubernetes Security',LF+'certified-kubernetes-security-specialist/'],
+['Kubernetes and Cloud Native Associate (KCNA)','CNCF / Linux Foundation','k8s',1,['Cloud native basics','Kubernetes fundamentals'],'Entry level',LF+'kubernetes-and-cloud-native-associate-kcna/'],
+['Kubernetes and Cloud Native Security Associate (KCSA)','CNCF / Linux Foundation','k8s',1,['Cloud native security basics'],'Entry level, Security',LF+'kubernetes-and-cloud-native-security-associate-kcsa/'],
+['CISSP','ISC2','sec',3,['Security programs','Architecture','Operations'],'Security Leadership','https://www.isc2.org/certifications/cissp'],
+['CCSP','ISC2','sec',3,['Cloud security','Compliance','Architecture'],'Cloud Security Architect','https://www.isc2.org/certifications/ccsp'],
+['CompTIA Security+','CompTIA','sec',1,['Core security concepts','Operations'],'Entry level, Security','https://www.comptia.org/certifications/security'],
+['GIAC certifications','GIAC','sec',0,['Specialized tracks'],'Varies by track','https://www.giac.org/certifications/']];
+let cc='';
+function drawCerts(){const cats=[['',t('all')],['aws','AWS'],['az','Azure'],['k8s','Kubernetes / CNCF'],['sec','Security']];
+ $('cf').innerHTML=cats.map(c=>`<button class="chip" data-cc="${c[0]}" aria-pressed="${c[0]===cc}">${esc(c[1])}</button>`).join('');$('cq').placeholder=t('cq');
+ const q=$('cq').value.trim().toLowerCase();
+ $('cg').innerHTML=CE.filter(c=>(!cc||c[2]===cc)&&(!q||(c[0]+c[1]+c[4].join(' ')+c[5]).toLowerCase().includes(q))).map(c=>`<article class="card"><div class="m">${esc(c[1])}</div><h3>${esc(c[0])}</h3><div class="m">${esc(t('diff'))}: ${esc(t('d'+c[3]))}</div><div class="m">${esc(t('exp'))}: ${esc(t('x'+c[3]))}</div>${c[4].map(k=>`<span class="tag">${esc(k)}</span>`).join('')}<p class="m">${esc(t('roles'))}: ${esc(c[5])}</p><p class="m">${esc(t('ce_st'))}</p><a href="${esc(c[6])}" target="_blank" rel="noopener noreferrer">${esc(t('ce_off'))}</a></article>`).join('');
+ $('pth').innerHTML=['DevOps Engineer','DevSecOps Engineer','Senior DevSecOps Engineer','Cloud Security Architect'].map(s=>`<span class="s">${s}</span>`).join('<span aria-hidden="true">→</span>')}
+$('cf').onclick=e=>{const b=e.target.closest('[data-cc]');if(b){cc=b.dataset.cc;drawCerts()}};$('cq').addEventListener('input',drawCerts);
+/* ---- leadership ---- */
+function prof(title,bio,tags,name){const f=['k_ph','LinkedIn','GitHub','k_web','k_ce','k_or'].map(k=>`<dt>${esc(T[lang][k]||k)}</dt><dd>${esc(t('ns'))}</dd>`).join('');return `<div class="av" aria-hidden="true">${(name||title)[0]}</div><h3>${esc(name||title)}<span class="smp">${esc(t('smpl'))}</span></h3>${name?`<div class="m">${esc(title)}</div>`:''}<p class="m">${esc(bio)}</p>${tags.map(k=>`<span class="tag">${esc(k)}</span>`).join('')}<dl class="f">${f}</dl>`}
+function drawLead(){$('fnd').innerHTML=prof(t('fd_t'),t('fd_b'),['DevSecOps','Cloud Architecture','Platform Engineering','Security Operations','Technical Strategy'],'FGBANEGAS');
+ $('crew').innerHTML=[1,2].map(()=>`<article class="card">${prof(t('cm_t'),t('cm_b'),['AWS','Azure','Kubernetes','DevSecOps'])}</article>`).join('')}
+/* ---- salary intelligence ---- */
+Object.assign(T.es,{n_sal:'Salarios',sl_t:'¿Cuánto más podrías ganar con certificaciones DevSecOps?',sl_d:'Compará salarios observados de perfiles comparables con y sin una certificación y calculá un escenario de mercado.',sl_n:'Una certificación puede asociarse con mayor remuneración, pero no la garantiza: también influyen experiencia, rol, ubicación, empleador y especialización. Los resultados son escenarios de mercado, no predicciones individuales.',sl_ph:'Tu remuneración actual',sl_none:'Datos insuficientes para esta combinación. No se muestra ningún porcentaje porque no hay un conjunto de datos verificado cargado (mínimo 30 casos por grupo).',sl_need:'Cada comparación necesitará: fuente, fecha de recolección, tamaño de muestra, moneda, período, mercado, metodología y limitaciones, y distinguir dato observado de estimación o escenario modelado.',sl_b:'Sin la certificación (mediana)',sl_a:'Con la certificación (mediana)',sl_p:'Diferencia asociada',sl_t2:'Escenario de mercado sobre tu remuneración',sl_kind:'Tipo de dato',sl_src:'Fuente',sl_dt:'Fecha',sl_n2:'Muestra'});
+Object.assign(T.en,{n_sal:'Salaries',sl_t:'How much more could you earn with DevSecOps certifications?',sl_d:'Compare observed salaries of comparable profiles with and without a certification and compute a market scenario.',sl_n:'A certification can be associated with higher pay but does not guarantee it: experience, role, location, employer and specialization also matter. Results are market scenarios, not individual predictions.',sl_ph:'Your current compensation',sl_none:'Insufficient data for this combination. No percentage is shown because no verified dataset is loaded (minimum 30 cases per group).',sl_need:'Each comparison will need: source, collection date, sample size, currency, period, market, methodology and limitations, and must separate observed data from estimates and modeled scenarios.',sl_b:'Without the certification (median)',sl_a:'With the certification (median)',sl_p:'Associated difference',sl_t2:'Market scenario on your compensation',sl_kind:'Data type',sl_src:'Source',sl_dt:'Date',sl_n2:'Sample'});
+// Records: {cert,role,seniority,country,currency,period,kind:'observed'|'estimate'|'model',median_uncert,median_cert,n_uncert,n_cert,source,date,method,limits}. Empty until a verified dataset is loaded.
+const SAL=[];
+function drawSal(){const keep=['sl_c','sl_r','sl_s','sl_k','sl_u'].map(i=>$(i).value);
+ const fill=(i,a)=>{$(i).innerHTML=a.map(x=>`<option>${esc(x)}</option>`).join('')};
+ fill('sl_c',CE.map(c=>c[0]));fill('sl_r',['DevSecOps Engineer','Cloud Security Engineer','Platform Engineer','SRE','Kubernetes Engineer','Application Security Engineer']);fill('sl_s',['Mid','Senior','Staff','Principal']);fill('sl_k',['Argentina','LATAM','United States','United Kingdom','EU','Global remote']);fill('sl_u',['USD','ARS','EUR']);
+ ['sl_c','sl_r','sl_s','sl_k','sl_u'].forEach((i,j)=>{if(keep[j])$(i).value=keep[j]});$('sl_v').placeholder=t('sl_ph');
+ const [c,r,s,k,u]=['sl_c','sl_r','sl_s','sl_k','sl_u'].map(i=>$(i).value),v=parseFloat($('sl_v').value);
+ const m=SAL.find(x=>x.cert===c&&x.role===r&&x.seniority===s&&x.country===k&&x.currency===u&&x.n_cert>=30&&x.n_uncert>=30);
+ if(!m){$('sres').innerHTML=`<p><b>${esc(t('sl_none'))}</b></p><p class="m">${esc(t('sl_need'))}</p>`;return}
+ const d=m.median_cert-m.median_uncert,p=d/m.median_uncert,mx=Math.max(m.median_cert,m.median_uncert),f=n=>n.toLocaleString(lang==='es'?'es-AR':'en-US');
+ let h=`<div class="bars"><div class="br"><span>${esc(t('sl_b'))}</span><i class="b" style="width:${m.median_uncert/mx*100}%"></i><span>${f(m.median_uncert)} ${u}</span></div><div class="br"><span>${esc(t('sl_a'))}</span><i style="width:${m.median_cert/mx*100}%"></i><span>${f(m.median_cert)} ${u}</span></div></div><p>${esc(t('sl_p'))}: ${f(d)} ${u} (${(p*100).toFixed(1)}%)</p>`;
+ if(v>0)h+=`<p><b>${esc(t('sl_t2'))}:</b> ${f(Math.round(v*(1+p)))} ${u}</p>`;
+ h+=`<p class="m">${esc(t('sl_kind'))}: ${esc(m.kind)} · ${esc(t('sl_src'))}: ${esc(m.source)} · ${esc(t('sl_dt'))}: ${esc(m.date)} · ${esc(t('sl_n2'))}: ${m.n_uncert}/${m.n_cert} · ${esc(m.period)} · ${esc(m.method)} · ${esc(m.limits)}</p>`;$('sres').innerHTML=h}
+['sl_c','sl_r','sl_s','sl_k','sl_u','sl_v'].forEach(i=>$(i).addEventListener('input',drawSal));
+/* ---- AWS certification paths ---- */
+Object.assign(T.es,{aw_t:'Laboratorio de rutas de certificación AWS',aw_d:'Seleccioná una ruta para iluminar la secuencia de aprendizaje y hacé clic en una certificación para ver detalles.',aw_n:'Catálogo contrastado con aws.amazon.com/certification el 7/11/2026. La página no indica requisitos de examen: las flechas son secuencias de aprendizaje editoriales de esta plataforma, no requisitos oficiales. La sección Professional de esa página no cargó completa, y GenAI Developer – Professional proviene de fuentes secundarias, sin confirmar. No se incluye la certificación Business AI Business Strategist (beta).',aw_sp:'Velocidad',aw_pz:'Pausar animación',aw_rs:'Reanudar animación',aw_next:'Siguientes pasos sugeridos (editorial)',aw_prev:'Previos sugeridos (editorial)',aw_roles:'Puestos (editorial)',aw_jobs:'Oportunidades y salarios relacionados: sin datos, la base de ofertas no está conectada.',aw_off:'Página oficial de AWS',aw_cat:'Catálogo oficial de AWS',aw_none:'ninguno'});
+Object.assign(T.en,{aw_t:'AWS certification paths lab',aw_d:'Select a path to light up the learning sequence and click a certification for details.',aw_n:'Catalog checked against aws.amazon.com/certification on 2026-11-07. The page states no exam prerequisites: arrows are this platform\'s editorial learning sequences, not official requirements. The Professional section of that page did not fully load, and GenAI Developer – Professional comes from secondary sources and is unconfirmed. The Business AI Business Strategist (beta) certification is not included.',aw_sp:'Speed',aw_pz:'Pause animation',aw_rs:'Resume animation',aw_next:'Suggested next steps (editorial)',aw_prev:'Suggested previous steps (editorial)',aw_roles:'Roles (editorial)',aw_jobs:'Related opportunities and salaries: no data, the jobs database is not connected.',aw_off:'Official AWS page',aw_cat:'Official AWS catalog',aw_none:'none'});
+const AB='https://aws.amazon.com/certification/';
+const GN=[['clf','Cloud Practitioner','AWS Certified Cloud Practitioner','F',20,110,'certified-cloud-practitioner/',['Conocimientos fundamentales de servicios y conceptos de la nube AWS.','Foundational knowledge of AWS cloud services and cloud computing.'],'Cloud Support, Sales Engineer'],
+['aif','AI Practitioner','AWS Certified AI Practitioner','F',20,330,'certified-ai-practitioner/',['Conceptos fundamentales de IA, ML e IA generativa en AWS.','Foundational AI, ML and generative AI concepts on AWS.'],'AI-adjacent roles'],
+['saa','Solutions Architect','AWS Certified Solutions Architect – Associate','A',250,40,'certified-solutions-architect-associate/',['Conocimientos técnicos sobre la amplitud de servicios AWS.','Technical knowledge across the breadth of AWS services.'],'Cloud Engineer, Solutions Architect'],
+['dva','Developer','AWS Certified Developer – Associate','A',250,120,'certified-developer-associate/',['Desarrollo, prueba, despliegue y depuración de aplicaciones en AWS.','Developing, testing, deploying and debugging AWS applications.'],'Cloud Developer, Platform Engineer'],
+['ops','CloudOps Engineer','AWS Certified CloudOps Engineer – Associate','A',250,200,'certified-cloudops-engineer-associate/',['Despliegue, gestión y operación de cargas en AWS.','Deploying, managing and operating workloads on AWS.'],'SRE, Cloud Operations'],
+['dea','Data Engineer','AWS Certified Data Engineer – Associate','A',250,280,'certified-data-engineer-associate/',['Modelos de datos, ciclo de vida y calidad de datos.','Data models, data life cycle and data quality.'],'Data Engineer'],
+['mle','ML Engineer','AWS Certified Machine Learning Engineer – Associate','A',250,360,'certified-machine-learning-engineer-associate/',['Roles técnicos de aprendizaje automático.','Technical machine learning roles.'],'ML Engineer'],
+['sap','Solutions Architect','AWS Certified Solutions Architect – Professional','P',480,60,'certified-solutions-architect-professional/',['Arquitectura y soluciones avanzadas en AWS; AWS indica 2+ años de experiencia.','Advanced AWS architecture and solutions; AWS cites 2+ years of experience.'],'Cloud Architect, Principal Architect'],
+['dop','DevOps Engineer','AWS Certified DevOps Engineer – Professional','P',480,170,'certified-devops-engineer-professional/',['Nivel profesional para DevOps (la descripción oficial no cargó en mi consulta).','Professional-level DevOps (the official description did not load in my check).'],'DevSecOps, Platform Engineer'],
+['gai','GenAI Developer','AWS Certified Generative AI Developer – Professional (unconfirmed)','P',480,340,'',['Sin confirmar en la página oficial consultada; verificar en el catálogo.','Unconfirmed on the official page I read; verify in the catalog.'],'GenAI builder'],
+['scs','Security','AWS Certified Security – Specialty','S',710,110,'certified-security-specialty/',['Protección de cargas y arquitecturas en AWS.','Securing workloads and architectures on AWS.'],'Cloud Security Engineer, DevSecOps'],
+['ans','Adv. Networking','AWS Certified Advanced Networking – Specialty','S',710,240,'certified-advanced-networking-specialty/',['Redes complejas y críticas en AWS. Retira el 31/12/2026.','Complex, critical networking on AWS. Retires 2026-12-31.'],'Network / Cloud Architect']];
+const GM=Object.fromEntries(GN.map(n=>[n[0],n]));
+const GE=['clf>saa','clf>dva','clf>ops','aif>mle','aif>dea','saa>sap','dva>dop','ops>dop','saa>scs','saa>ans','mle>gai','dva>gai','dop>scs','scs>sap'];
+const GL={F:['Fundacional','Foundational'],A:['Asociado','Associate'],P:['Profesional','Professional'],S:['Especialidad','Specialty']};
+const GP=[['jr',['Trayecto DevSecOps (ilustrativo)','DevSecOps journey (illustrative)'],['clf','dva','dop','scs','sap']],['ar',['Arquitectura cloud','Cloud architecture'],['clf','saa','sap']],['dv',['Desarrollo cloud','Cloud development'],['clf','dva']],['op',['Operaciones cloud','Cloud operations'],['clf','ops']],['do',['DevOps y plataforma','DevOps & platform'],['clf','dva','dop']],['se',['Seguridad / DevSecOps','Security / DevSecOps'],['clf','saa','scs']],['nw',['Redes avanzadas','Advanced networking'],['clf','saa','ans']],['ai',['IA y datos','AI & data'],['aif','mle','gai']]];
+let awp='jr',awn='dop',awz=false;
+const reduced=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+function drawAws(){const P=GP.find(p=>p[0]===awp),on=new Set(P[2]),ae=new Set();P[2].forEach((n,i)=>{if(i)ae.add(P[2][i-1]+'>'+n)});const sp=+$('awsp').value,red=reduced();
+ $('awp').innerHTML=GP.map(p=>`<button class="chip" data-p="${p[0]}" aria-pressed="${p[0]===awp}">${esc(L(p[1]))}</button>`).join('');
+ let s=[0,1,2,3].map(i=>`<text class="gh" x="${20+i*230}" y="20">${esc(L(GL['FAPS'[i]]))}</text>`).join('');
+ s+=GE.map(e=>{const [a,b]=e.split('>'),p=GM[a],q=GM[b],fw=q[4]>p[4],x1=fw?p[4]+160:p[4],x2=fw?q[4]:q[4]+160,y1=p[5]+20,y2=q[5]+20,mx=(x1+x2)/2,d=`M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}`,a2=ae.has(e);
+ return `<path class="e2${a2?' on':''}" d="${d}"/>`+(a2&&!red?`<circle r="3.5" fill="#ede5ff"><animateMotion dur="${3/sp}s" repeatCount="indefinite" path="${d}"/></circle>`:'')}).join('');
+ s+=GN.map(n=>`<g class="nd${on.has(n[0])?' on':''}${n[0]===awn?' sel':''}" tabindex="0" role="button" data-g="${n[0]}" aria-label="${esc(n[2])}"><rect x="${n[4]}" y="${n[5]}" width="160" height="40" rx="8"/><text x="${n[4]+80}" y="${n[5]+25}">${esc(n[1])}</text></g>`).join('');
+ $('awg').innerHTML=s;$('awg').style.setProperty('--sp',sp);$('awg').classList.toggle('pz',awz);$('awpz').textContent=t(awz?'aw_rs':'aw_pz');$('awpz').setAttribute('aria-pressed',awz);
+ try{awz?$('awg').pauseAnimations():$('awg').unpauseAnimations()}catch(e){}
+ const n=GM[awn],nx=GE.filter(e=>e.startsWith(awn+'>')).map(e=>GM[e.split('>')[1]][1]),pv=GE.filter(e=>e.endsWith('>'+awn)).map(e=>GM[e.split('>')[0]][1]);
+ $('awi').innerHTML=`<h3>${esc(n[2])}</h3><dl><dt>${esc(L(GL[n[3]]))}</dt><dd>${esc(L(n[7]))}</dd><dt>${esc(t('aw_roles'))}</dt><dd>${esc(n[8])}</dd><dt>${esc(t('aw_next'))}</dt><dd>${esc(nx.join(', ')||t('aw_none'))}</dd><dt>${esc(t('aw_prev'))}</dt><dd>${esc(pv.join(', ')||t('aw_none'))}</dd><dt>–</dt><dd>${esc(t('aw_jobs'))}</dd></dl><p><a href="${n[6]?AB+n[6]:AB}" target="_blank" rel="noopener noreferrer">${esc(t(n[6]?'aw_off':'aw_cat'))}</a></p>`}
+$('awp').onclick=e=>{const b=e.target.closest('[data-p]');if(b){awp=b.dataset.p;drawAws()}};
+const awpick=e=>{const g=e.target.closest('[data-g]');if(g){awn=g.dataset.g;drawAws()}};$('awg').addEventListener('click',awpick);$('awg').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();awpick(e)}});
+$('awpz').onclick=()=>{awz=!awz;drawAws()};$('awsp').onchange=drawAws;
+/* ---- i18n ---- */
+function apply(){document.documentElement.lang=lang==='es'?'es-AR':'en';document.title=t('title');
+ document.querySelector('meta[name=description]').content=t('desc');document.querySelector('meta[property="og:title"]').content=t('title');
+ document.querySelectorAll('[data-i]').forEach(n=>n.textContent=t(n.dataset.i));
+ document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+ $('zi').setAttribute('aria-label','Zoom +');drawPat();drawLay();drawInfo();drawComp();drawSel();drawCand();drawTools();drawOpp();drawCerts();drawSal();drawAws();drawLead();$('fe2').textContent='';$('fo').textContent=''}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.setItem('lang',lang)}catch(e){}apply()});
+$('bg').onclick=()=>{const o=$('nl').classList.toggle('o');$('bg').setAttribute('aria-expanded',o)};$('nl').onclick=()=>$('nl').classList.remove('o');
+drawDia();apply();
+</script>
+</body>
+</html>
